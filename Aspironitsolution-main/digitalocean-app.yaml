@@ -1,0 +1,52 @@
+# DigitalOcean App Platform spec for Aspiron IT Solutions website
+name: aspiron-website
+services:
+  - name: web
+    git:
+      repo_clone_url: https://example.com/your/repo.git
+      branch: main
+      deploy_on_push: true
+    dockerfile_path: Dockerfile
+    http_port: 8080
+    instance_count: 1
+    instance_size_slug: basic-xxs
+    routes:
+      - path: /
+        preserve_path_prefix: true
+        health_check:
+          initial_delay_seconds: 5
+          period_seconds: 10
+          timeout_seconds: 5
+          success_threshold: 1
+          failure_threshold: 3
+          port: 8080
+          path: /healthz
+    envs:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "8080"
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        type: SECRET
+        value: changeme
+      - key: SESSION_SECRET
+        type: SECRET
+        value: changeme-secret
+      - key: SMTP_HOST
+        value: smtp.yourprovider.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        value: username
+      - key: SMTP_PASS
+        type: SECRET
+        value: password
+      - key: CONTACT_FROM
+        value: no-reply@aspironit.com
+      - key: CONTACT_TO
+        value: hello@aspironit.com
+    volumes:
+      - name: data
+        mount_path: /app/assets/data

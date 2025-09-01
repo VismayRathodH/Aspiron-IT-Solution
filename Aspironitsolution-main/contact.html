@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Aspiron IT Solutions</title>
+  <meta name="description" content="Contact Aspiron IT Solutions for software development and IT services.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="contact">
+  <header class="site-header">
+    <a class="logo" href="/">
+      <img src="assets/img/logo.svg" alt="Aspiron IT Solutions logo" width="36" height="36">
+      <span>Aspiron IT Solutions</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <p class="lead">We usually respond within one business day.</p>
+
+    <div class="contact-grid">
+      <section>
+        <h2>Reach us directly</h2>
+        <ul class="contact-list">
+          <li><strong>Phone:</strong> <a class="btn outline" href="tel:+91 91570 14353">Call: +91 91570 14353</a><a
+              class="btn outline" href="tel:+91 8866823230">Call: +91 8866823230</a>
+          <li><strong>Email:</strong> <a id="contact-email" class="btn outline" href=""></a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Project inquiry</h2>
+        <form action="https://formspree.io/f/xeolzrno" method="POST">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required>
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <small class="error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+          <button class="btn primary" type="submit">Send</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="muted">This form is our reference only..</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <br><br><br><br>
+    <div class="footer-inner">
+
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="Aspiron IT Solutions" width="28" height="28">
+        <strong>Aspiron IT Solutions</strong>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="contact.html">Get in touch</a>
+        <a class="btn outline" href="tel:+91 91570 14353">Call: +91 91570 14353</a>
+        <a class="btn outline" href="tel:+91 8866823230">Call: +91 8866823230</a>
+      </div>
+      <!-- Contacts -->
+      <small>© <span id="year"></span> Aspiron IT Solutions. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/contact.js" defer></script>
+  <script src="assets/js/settings.js" defer></script>
+</body>
+
+</html>

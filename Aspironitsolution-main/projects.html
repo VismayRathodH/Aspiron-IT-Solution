@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Aspiron IT Solutions</title>
+  <meta name="description" content="A portfolio of software and IT projects delivered by Aspiron IT Solutions.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .project-card {
+      background: #1e1e2f; color: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .project-icon {
+      font-size: 3rem;
+      color: #4da3ff;
+      margin-bottom: 15px;
+    }
+    .project-title {
+      font-size: 1.25rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .project-description {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body data-page="projects">
+  <header class="site-header">
+    <a class="logo" href="/">
+      <img src="assets/img/logo.svg" alt="Aspiron IT Solutions logo" width="36" height="36">
+      <span>Aspiron IT Solutions</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects-section">
+      <h1 style="text-align:center; padding-top:20px; font-size:;">Our Projects</h1>
+      <div class="projects-container">
+        
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-car"></i></div>
+          <div class="project-title">Advanced Driver Monitoring System – Redefining Road Safety</div>
+          <div class="project-description">Our real-time Driver Monitoring System actively evaluates driver state and behavior to detect potential risks before they escalate. With intelligent recognition of signs such as drowsiness, distraction, and seatbelt non-compliance, it provides timely visual and audible alerts, helping drivers maintain focus and compliance. Operating seamlessly in the background, it offers instant, clear status feedback and supports a safer driving environment for both private and commercial fleets.</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-dog"></i></div>
+          <div class="project-title">Advanced Animal Detection – 24/7 Agricultural Protection</div>
+          <div class="project-description">The Advanced Animal Detection System is designed to safeguard farmland from costly animal intrusion, day and night. Using high-accuracy identification and automated deterrence strategies, it detects potential threats early and alerts farmers instantly—reducing crop loss, protecting yields, and increasing peace of mind. Its reliable, weather-resistant design ensures uninterrupted protection and can be easily integrated into existing surveillance systems.</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-camera"></i></div>
+          <div class="project-title">Advanced ANPR – Smarter Vehicle Identification</div>
+          <div class="project-description">Our Automatic Number Plate Recognition (ANPR) solution delivers rapid, reliable vehicle identification under a wide range of real-world conditions. With intelligent data matching and a seamless user interface, it provides actionable insights for law enforcement, parking management, traffic operations, and corporate security. Built for speed, accuracy, and integration, this system empowers organizations to monitor and respond in real time, enhancing safety, compliance, and operational efficiency.</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-gem"></i></div>
+          <div class="project-title">AR/VR Jewelry Try-On – The Future of Luxury Retail</div>
+          <div class="project-description">Our Augmented and Virtual Reality Jewelry Try-On platform transforms how customers interact with fine jewelry. Offering a highly immersive, personalized, and contactless experience, it enables shoppers to explore collections virtually—whether on their device at home or in an interactive showroom. Retailers gain the ability to showcase more designs without additional display space, increase purchase confidence, and capture valuable customer insights.</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-microphone"></i></div>
+          <div class="project-title">Intelligent Voice Assistant Solutions – Pioneering Conversational AI</div>
+          <div class="project-description">Our Intelligent Voice Assistant Solutions bring intuitive, natural, and human-like communication to technology. Leveraging advanced speech recognition, natural language understanding, and contextual awareness, these assistants deliver responsive, relevant, and engaging interactions. From enhancing accessibility and automating customer service to enabling hands-free device control and personalized recommendations, our voice technology empowers businesses to connect with users in entirely new ways. Designed for seamless integration and scalability, our solutions open the door to innovative, efficient, and accessible human-computer interactions across industries.</div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+   <footer class="site-footer">
+    <br><br><br><br>
+    <div class="footer-inner">
+      
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="Aspiron IT Solutions" width="28" height="28">
+        <strong>Aspiron IT Solutions</strong>
+      </div>
+      <div class="actions">
+          <a class="btn primary" href="contact.html">Get in touch</a>
+          <a class="btn outline" href="tel:+91 91570 14353">Call: +91 91570 14353</a>
+          <a class="btn outline" href="tel:+91 8866823230">Call: +91 8866823230</a>
+        </div>
+      <!-- Contacts -->
+      <small>© <span id="year"></span> Aspiron IT Solutions. All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>

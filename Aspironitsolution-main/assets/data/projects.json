@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "smart-retail-analytics",
+    "title": "Smart Retail Analytics",
+    "summary": "Edge data capture with cloud dashboards reducing shrinkage by 19% across 120+ stores.",
+    "category": "Data & AI",
+    "featured": true,
+    "stack": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Azure",
+      "Power BI"
+    ],
+    "link": "#"
+  },
+  {
+    "slug": "logistics-optimizer",
+    "title": "Logistics Optimizer",
+    "summary": "Route planning SaaS saving 22% fuel costs for a mid-market fleet.",
+    "category": "SaaS Platform",
+    "featured": true,
+    "stack": [
+      "Node.js",
+      "NestJS",
+      "React",
+      "Redis",
+      "AWS"
+    ],
+    "link": "#"
+  },
+  {
+    "slug": "fintech-onboarding",
+    "title": "Fintech KYC Onboarding",
+    "summary": "Compliant onboarding with OCR/KYC bringing TTV down to minutes.",
+    "category": "Fintech",
+    "featured": true,
+    "stack": [
+      ".NET",
+      "React",
+      "Azure AD B2C",
+      "Key Vault"
+    ],
+    "link": "#"
+  },
+  {
+    "slug": "ecommerce-modernization",
+    "title": "E‑commerce Modernization",
+    "summary": "Monolith to microservices migration with 99.98% uptime and faster releases.",
+    "category": "Cloud & DevOps",
+    "featured": false,
+    "stack": [
+      "Kubernetes",
+      "Terraform",
+      "Grafana",
+      "GCP"
+    ],
+    "link": "#"
+  }
+]

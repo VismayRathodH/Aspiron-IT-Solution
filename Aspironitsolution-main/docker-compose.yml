@@ -1,0 +1,41 @@
+version: '3.9'
+services:
+  app:
+    build: .
+    container_name: aspiron-app
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      ADMIN_USER: ${ADMIN_USER:-admin}
+      ADMIN_PASS: ${ADMIN_PASS:-changeme}
+      SESSION_SECRET: ${SESSION_SECRET:-change-me-please}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PASS: ${SMTP_PASS}
+      CONTACT_FROM: ${CONTACT_FROM}
+      CONTACT_TO: ${CONTACT_TO}
+    volumes:
+      - ./assets/data:/app/assets/data
+    networks:
+      - web
+  caddy:
+    image: caddy:2
+    container_name: aspiron-caddy
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+    networks:
+      - web
+networks:
+  web:
+    driver: bridge
+volumes:
+  caddy_data:
+  caddy_config:
